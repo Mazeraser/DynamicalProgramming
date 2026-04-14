@@ -1,0 +1,14 @@
+/home/philonid/Рабочий стол/АCД(Курсач)/DynamizalProgramming/DynamicalProgramming/bin/Debug/net10.0/DynamicalProgramming
+/home/philonid/Рабочий стол/АCД(Курсач)/DynamizalProgramming/DynamicalProgramming/bin/Debug/net10.0/DynamicalProgramming.deps.json
+/home/philonid/Рабочий стол/АCД(Курсач)/DynamizalProgramming/DynamicalProgramming/bin/Debug/net10.0/DynamicalProgramming.runtimeconfig.json
+/home/philonid/Рабочий стол/АCД(Курсач)/DynamizalProgramming/DynamicalProgramming/bin/Debug/net10.0/DynamicalProgramming.dll
+/home/philonid/Рабочий стол/АCД(Курсач)/DynamizalProgramming/DynamicalProgramming/bin/Debug/net10.0/DynamicalProgramming.pdb
+/home/philonid/Рабочий стол/АCД(Курсач)/DynamizalProgramming/DynamicalProgramming/obj/Debug/net10.0/DynamicalProgramming.GeneratedMSBuildEditorConfig.editorconfig
+/home/philonid/Рабочий стол/АCД(Курсач)/DynamizalProgramming/DynamicalProgramming/obj/Debug/net10.0/DynamicalProgramming.AssemblyInfoInputs.cache
+/home/philonid/Рабочий стол/АCД(Курсач)/DynamizalProgramming/DynamicalProgramming/obj/Debug/net10.0/DynamicalProgramming.AssemblyInfo.cs
+/home/philonid/Рабочий стол/АCД(Курсач)/DynamizalProgramming/DynamicalProgramming/obj/Debug/net10.0/DynamicalProgramming.csproj.CoreCompileInputs.cache
+/home/philonid/Рабочий стол/АCД(Курсач)/DynamizalProgramming/DynamicalProgramming/obj/Debug/net10.0/DynamicalProgramming.dll
+/home/philonid/Рабочий стол/АCД(Курсач)/DynamizalProgramming/DynamicalProgramming/obj/Debug/net10.0/refint/DynamicalProgramming.dll
+/home/philonid/Рабочий стол/АCД(Курсач)/DynamizalProgramming/DynamicalProgramming/obj/Debug/net10.0/DynamicalProgramming.pdb
+/home/philonid/Рабочий стол/АCД(Курсач)/DynamizalProgramming/DynamicalProgramming/obj/Debug/net10.0/DynamicalProgramming.genruntimeconfig.cache
+/home/philonid/Рабочий стол/АCД(Курсач)/DynamizalProgramming/DynamicalProgramming/obj/Debug/net10.0/ref/DynamicalProgramming.dll

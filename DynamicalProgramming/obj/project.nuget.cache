@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "FRHL1BymR6o=",
+  "success": true,
+  "projectFilePath": "/home/philonid/Рабочий стол/АCД(Курсач)/DynamizalProgramming/DynamicalProgramming/DynamicalProgramming.csproj",
+  "expectedPackageFiles": [
+    "/home/philonid/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.0/microsoft.aspnetcore.app.ref.10.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
